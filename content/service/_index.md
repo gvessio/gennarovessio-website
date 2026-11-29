@@ -66,10 +66,6 @@ I have served as evaluator for research projects and outputs including **PRIN 20
 - **NVIDIA GPU Grant**, 2018
 - **SFLA Best Presentation**, 2018
 
-## Institutional responsibilities
-
-I serve on the doctoral boards in Computer Science at the University of Bari Aldo Moro and in Aerospace Engineering and Sciences at the Polytechnic University of Bari. I also coordinate departmental [student orientation](https://gvessio.github.io/orientamento-dib/) and serve as academic contact for university agreements with Deep Learning Italia and AI Factory.
-
 ## Outreach
 
 I regularly take part in public-engagement and science-communication activities on artificial intelligence and its applications, including seminars, public events, school initiatives and interviews.
