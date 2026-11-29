@@ -11,15 +11,17 @@ This has gradually led me toward a broader research direction: **efficient and t
 
 My main application domains include **e-health**, **drone vision and autonomous systems**, and **digital humanities / cultural heritage**. Over the years I have also worked on handwriting analysis, biometrics, knowledge graphs, probabilistic models, formal methods and other topics—research careers are rarely straight lines!
 
+At CILAB, I lead the research line on deep learning and computer vision, working with doctoral students and research collaborators.
+
 ## Current directions
 
 ### Efficient AI
 
-I am interested in making modern learning systems less computationally demanding, especially for computer vision and multimodal applications. This includes efficient adaptation, lightweight architectures and deployment in resource-constrained settings such as drones and edge devices.
+I am interested in making modern learning systems less computationally demanding, especially for computer vision and multimodal applications. This includes few-shot learning, parameter-efficient adaptation, lightweight architectures and deployment in resource-constrained settings such as drones and edge devices.
 
 ### Trustworthy AI
 
-A model that performs well is not necessarily a model we should trust. My work focuses on specific aspects of trustworthy AI, particularly interpretability and explainability, knowledge-aware learning, and methods designed to make AI systems more transparent and meaningful to domain experts.
+A model that performs well is not necessarily a model we should trust. My work focuses on specific aspects of trustworthy AI, particularly interpretability and explainability, knowledge-aware learning, and methods designed to make AI systems more transparent and meaningful to domain experts. We are also beginning to explore mechanistic interpretability of foundation models.
 
 ### Multimodal AI
 

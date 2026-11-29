@@ -7,6 +7,15 @@ subtitle: "Information, resources and unsolicited advice for students considerin
 
 I regularly supervise or co-supervise B.Sc., M.Sc. and Ph.D. students working on research topics in deep learning and related areas.
 
+## Doctoral supervision
+
+At CILAB, I supervise or co-supervise doctoral research across several of our research directions.
+
+- **Supervisor:** Emanuele Fontana (foundation model interpretability), Walter Mangione (multimodal medical AI), Lucrezia Laraspata (AI for human capital management), Ivan Rinaldi (cross-modal generation).
+- **Co-supervisor:** Mattia Colucci (AI robustness), Lorenzo Abatescianni (knowledge-centric learning), Emanuele Colonna (digital humans), Nicola Fanelli (art understanding), Pasquale De Marinis (drone vision), Raffaele Scaringi (AI for art), Rosa Porro (crowdfunding analytics).
+
+These include both ongoing and previous doctoral projects.
+
 ### Opportunities
 
 Depending on the topic and current availability, thesis projects may offer opportunities to:

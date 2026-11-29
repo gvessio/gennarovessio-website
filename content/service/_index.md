@@ -15,11 +15,13 @@ In August 2026, I received an **IAPR Distinction Award**, together with Vice Cha
 
 I am also affiliated with **CINI-AIIS**, **CITEL**, **CEDITH** and the **Gruppo di Ingegneria Informatica (GII)**.
 
+## Conference and editorial leadership
+
+I served as **Area Chair for NeurIPS** in 2026 and will serve in the same role for **ICML** in 2027. I am also serving as an **Action Editor for the ECML PKDD 2027 Journal Track**, associated with the Springer Nature journals *Machine Learning* and *Data Mining and Knowledge Discovery*.
+
 ## Reviewing and Program Committees
 
 I regularly serve as a reviewer and Program Committee member for international conferences in artificial intelligence, machine learning, computer vision and pattern recognition.
-
-I served as **Area Chair for NeurIPS** in 2026 and will serve in the same role for **ICML** in 2027. I am also serving as an **Action Editor for the ECML PKDD 2027 Journal Track**, associated with the Springer Nature journals *Machine Learning* and *Data Mining and Knowledge Discovery*.
 
 Selected conferences include **AAAI, CVPR, ECCV, ACL, ECML PKDD, ECAI, WACV, ICPR, CBMS, IJCNN**, and **ICDAR**.
 
@@ -37,6 +39,8 @@ In 2025 I was recognised as a **Distinguished Program Committee Member at ECML P
 ## Scientific events
 
 Selected organisation roles include:
+
+- **[IFSA-EUSFLAT 2027](https://eusflat.org/2027-conference/)** — Organizing Committee member, Bari
 
 - **[PRESTIGE 2026](https://sites.google.com/view/prestige-icpr2026/)** — Pattern Recognition and Computer Vision for eHeritage and Digital Humanities Workshop, ICPR 2026, Lyon
 - **ADV 2025** — International Workshop on Advances in Drone Vision, ICIAP 2025, Rome
@@ -61,6 +65,10 @@ I have served as evaluator for research projects and outputs including **PRIN 20
 - **FedCSIS Distinction Award**, 2023
 - **NVIDIA GPU Grant**, 2018
 - **SFLA Best Presentation**, 2018
+
+## Institutional responsibilities
+
+I serve on the doctoral boards in Computer Science at the University of Bari Aldo Moro and in Aerospace Engineering and Sciences at the Polytechnic University of Bari. I also coordinate departmental [student orientation](https://gvessio.github.io/orientamento-dib/) and serve as academic contact for university agreements with Deep Learning Italia and AI Factory.
 
 ## Outreach
 

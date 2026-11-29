@@ -11,7 +11,7 @@ I like research projects when they create the conditions to test ideas outside a
 
 **2024–2026 · Principal Investigator · Italian Ministry of Infrastructure and Transport · €200k**
 
-VISTA investigates the use of drones, computer vision and AI to improve situational awareness and support post-crash emergency response. The project combines real-world experimentation with local authorities and emergency stakeholders with research on visual assistance from autonomous aerial platforms.
+VISTA investigates the use of drones, computer vision and AI to improve situational awareness and support post-crash emergency response. The project combines real-world experimentation with local authorities and emergency stakeholders with research on visual assistance from autonomous aerial platforms. The project concluded in 2026, with a final event at the Ministry in Rome on 17 June. [Related publication](https://doi.org/10.1007/978-3-032-39518-4_31).
 
 {{< youtube otm8X46xtcM >}}
 
@@ -19,7 +19,7 @@ VISTA investigates the use of drones, computer vision and AI to improve situatio
 
 **2026–2027 · Scientific lead of the University research contract · €111.6k**
 
-Research and development of the Cash-Flow Management component within the ACCESSO project, funded under the PIA / PR Puglia FESR-FSE+ 2021–2027 framework.
+Research and development of the Cash-Flow Management component within the ACCESSO project in collaboration with Carelli Servizi Globali Reali, funded under the PIA / PR Puglia FESR-FSE+ 2021–2027 framework.
 
 ### ISCRA C / CINECA
 
@@ -67,6 +67,6 @@ AI and data-driven methods for personalised healthy-food pathways against obesit
 
 ## Earlier projects
 
-Previous activities include **NEED — Next-Gen Digital Diagnostics**, a PNC-funded project on explainable and trustworthy AI for digital diagnostics; and the PNRR-funded projects **MIAFF — Modello Integrato di Analisi dei Fabbisogni Formativi**, on training-needs analysis for small local authorities; **FAIR — Future Artificial Intelligence Research**, where I contributed to Spoke 6 on Symbiotic AI; and **GRINS — Growing Resilient, INclusive and Sustainable**, where I contributed to research on territorial sustainability.
+Previous activities include **NEED — Next-Gen Digital Diagnostics**, a PNC-funded project on explainable and trustworthy AI for digital diagnostics; **MIAFF — Modello Integrato di Analisi dei Fabbisogni Formativi**, on training-needs analysis for small local authorities (Department of Public Administration); and the PNRR-funded projects **FAIR — Future Artificial Intelligence Research**, where I contributed to Spoke 6 on Symbiotic AI; and **GRINS — Growing Resilient, INclusive and Sustainable**, where I contributed to research on territorial sustainability.
 
 Earlier work also includes the **HAND** PRIN project on handwriting analysis against neuromuscular diseases and a multidisciplinary **Horizon Europe Seeds** project on the digitisation and valorisation of written cultural heritage.

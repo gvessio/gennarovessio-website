@@ -13,6 +13,7 @@ For a complete bibliographic record, see [Google Scholar](https://scholar.google
 
 ## 2026
 
+- Rinaldi, I., Mendula, M., Fanelli, N., Levé, F., Testi, M., Castellano, G., Vessio, G. **“Art2Mus: Artwork-to-Music Generation via Visual Conditioning and Large-Scale Cross-Modal Alignment.”** *ACM Transactions on Multimedia Computing, Communications, and Applications*, 2026 (to appear). [arXiv](https://arxiv.org/abs/2602.17599)
 - De Marinis, P., Kaymak, U., Brussee, R., Vessio, G., Castellano, G. **“Matching-Based Few-Shot Semantic Segmentation Models Are Interpretable by Design.”** *Advances in Neural Information Processing Systems (NeurIPS 2026)*, 2026 (to appear). [arXiv](https://arxiv.org/abs/2511.18163)
 - Manco, F., Rinaldi, I., Anglani, R., Lella, E., Castellano, G., Vessio, G. **“Unsupervised emotion pattern discovery in long-form speech via acoustic clustering and language model interpretation.”** *Multimedia Tools and Applications*, 85, 869. [DOI / paper](https://doi.org/10.1007/s11042-026-21994-0)
 - Scaringi, R., Sierra-Múnera, A., Vessio, G., Castellano, G., Krestel, R. **“KARAMEL: Knowledge-Aware Ranking for Multimodal Entity Linking in the Arts via Heterogeneous Graphs.”** *Machine Learning*, 115, 243. [DOI / paper](https://doi.org/10.1007/s10994-026-07172-1)
@@ -23,8 +24,8 @@ For a complete bibliographic record, see [Google Scholar](https://scholar.google
 - Testi, M., Fiorentino, M.C., Ballabio, M., Visani, G., Ciccozzi, M., Frontoni, E., Moccia, S., Vessio, G. **“FetalMLOps: Operationalizing Machine Learning Models for Standard Fetal Ultrasound Plane Classification.”** *Medical & Biological Engineering & Computing*, 64(1), 75–90. [DOI / paper](https://doi.org/10.1007/s11517-025-03436-5)
 - Brescia, F., Alemán Santana, B.E., Diaz, M., Vessio, G., Ferrer, M.A., Castellano, G. **“Integrating robotic kinematics and dynamics with online handwriting features for dysgraphia classification.”** *Biomedical Signal Processing and Control*, 112, 108560. [DOI / paper](https://doi.org/10.1016/j.bspc.2025.108560)
 - De Marinis, P., Iammarino, A., Vessio, G., Castellano, G. **“WeedDiffusion: A Dual-Branch Synthetic Augmentation Framework for Weed Mapping.”** *ICPR 2026*, LNCS 16813, 545–559. [DOI / paper](https://doi.org/10.1007/978-3-032-31583-0_36)
-<!-- - Fanelli, N., De Marinis, P., Scaringi, R., Cetinic, E., Vessio, G., Castellano, G. **“Understanding How MLLMs Describe Artworks Using Token Activation Maps.”** *ICPR 2026 Workshops*. [arXiv / paper](https://arxiv.org/abs/2606.27947) -->
-<!-- - De Marinis, P., Cherubini, S., Arcangeli, P., Palombo, N., Iurato, V., Castellano, G., Angelillo, M.T., Vessio, G. **“Towards Real-Time Drone Vision for Road Safety.”** *ICPR 2026 Workshops*. [DBLP record](https://dblp.org/pid/151/5820) -->
+- Fanelli, N., De Marinis, P., Scaringi, R., Cetinic, E., Vessio, G., Castellano, G. **“Understanding How MLLMs Describe Artworks Using Token Activation Maps.”** *ICPR 2026 Workshops*. [DOI / paper](https://doi.org/10.1007/978-3-032-39385-2_9)
+- De Marinis, P., Cherubini, S., Arcangeli, P., Palombo, N., Iurato, V., Castellano, G., Angelillo, M.T., Vessio, G. **“Towards Real-Time Drone Vision for Road Safety.”** *ICPR 2026 Workshops*. [DOI / paper](https://doi.org/10.1007/978-3-032-39518-4_31)
 
 ## 2025
 
@@ -45,6 +46,8 @@ For a complete bibliographic record, see [Google Scholar](https://scholar.google
 - Amendola, D., Basile, A., Castellano, G., Vessio, G., Zaza, G. **“From Voxels to Insights: Exploring the Effectiveness and Transparency of Graph Neural Networks in Brain Tumor Segmentation.”** *IJCNN 2024*, 1–7. [DOI / paper](https://doi.org/10.1109/IJCNN60899.2024.10650146)
 
 ## 2023
+
+- Mari, A., Vessio, G., Vergari, A. **“Unifying and Understanding Overparameterized Circuit Representations via Low-Rank Tensor Decompositions.”** *TPM Workshop at UAI 2023*. [OpenReview / paper](https://openreview.net/forum?id=1btutFdIya)
 
 - Castellano, G., De Marinis, P., Vessio, G. **“Weed mapping in multispectral drone imagery using lightweight vision transformers.”** *Neurocomputing*, 562, 126914. [DOI / paper](https://doi.org/10.1016/j.neucom.2023.126914)
 - Castellano, G., Cotardo, E., Mencar, C., Vessio, G. **“Density-based clustering with fully-convolutional networks for crowd flow detection from drones.”** *Neurocomputing*, 526, 169–179. [DOI / paper](https://doi.org/10.1016/j.neucom.2023.01.059)
