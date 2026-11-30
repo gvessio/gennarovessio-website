@@ -48,7 +48,6 @@ For a complete bibliographic record, see [Google Scholar](https://scholar.google
 ## 2023
 
 - Mari, A., Vessio, G., Vergari, A. **“Unifying and Understanding Overparameterized Circuit Representations via Low-Rank Tensor Decompositions.”** *TPM Workshop at UAI 2023*. [OpenReview / paper](https://openreview.net/forum?id=1btutFdIya)
-
 - Castellano, G., De Marinis, P., Vessio, G. **“Weed mapping in multispectral drone imagery using lightweight vision transformers.”** *Neurocomputing*, 562, 126914. [DOI / paper](https://doi.org/10.1016/j.neucom.2023.126914)
 - Castellano, G., Cotardo, E., Mencar, C., Vessio, G. **“Density-based clustering with fully-convolutional networks for crowd flow detection from drones.”** *Neurocomputing*, 526, 169–179. [DOI / paper](https://doi.org/10.1016/j.neucom.2023.01.059)
 - Casalino, G., Castellano, G., Consiglio, A., Nuzziello, N., Vessio, G. **“MicroRNA expression classification for pediatric multiple sclerosis identification.”** *Journal of Ambient Intelligence and Humanized Computing*, 14, 15851–15860. [DOI / paper](https://doi.org/10.1007/s12652-021-03091-2)
