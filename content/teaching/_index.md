@@ -21,11 +21,6 @@ The course focuses on intelligent systems capable of adapting, learning from exp
 
 This course bridges programming theory and practical software development. It emphasises core programming skills, computational thinking and problem solving, helping students turn abstract concepts into concrete implementations.
 
-### Foundations of Deep Learning
-**Joint second-level Master in Artificial Intelligence and Data Science · University of Bari and Polytechnic University of Bari (2026/27)**
-
-[Programme](https://masteriads.com/programma/)
-
 ## Other teaching
 
 Over the years I have also taught or co-taught **Big Data Management and Analysis**, **Computational Intelligence** at M.Sc. level, **Formal Methods for Security**, courses in **Computer Science / Information Processing Systems** at the School of Medicine, and **Java Programming Basics** at ITS Apulia Digital Maker.
