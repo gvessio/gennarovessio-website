@@ -41,7 +41,6 @@ In 2025 I was recognised as a **Distinguished Program Committee Member at ECML P
 Selected organisation roles include:
 
 - **[IFSA-EUSFLAT 2027](https://eusflat.org/2027-conference/)** — Organizing Committee member, Bari
-
 - **[PRESTIGE 2026](https://sites.google.com/view/prestige-icpr2026/)** — Pattern Recognition and Computer Vision for eHeritage and Digital Humanities Workshop, ICPR 2026, Lyon
 - **ADV 2025** — International Workshop on Advances in Drone Vision, ICIAP 2025, Rome
 - **Applications of AI in the Analysis of Cultural and Artistic Heritage**, Special Session at MLSP 2025, Istanbul
