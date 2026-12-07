@@ -13,7 +13,7 @@ For a complete bibliographic record, see [Google Scholar](https://scholar.google
 
 ## 2026
 
-- Rinaldi, I., Mendula, M., Fanelli, N., Levé, F., Testi, M., Castellano, G., Vessio, G. **“Art2Mus: Artwork-to-Music Generation via Visual Conditioning and Large-Scale Cross-Modal Alignment.”** *ACM Transactions on Multimedia Computing, Communications, and Applications*, 2026 (to appear). [arXiv](https://arxiv.org/abs/2602.17599)
+- Rinaldi, I., Mendula, M., Fanelli, N., Levé, F., Testi, M., Castellano, G., Vessio, G. **“Art2Mus: Artwork-to-Music Generation via Visual Conditioning and Large-Scale Cross-Modal Alignment.”** *ACM Transactions on Multimedia Computing, Communications, and Applications*, 2026 (in press). [DOI / paper](https://doi.org/10.1145/3872438)
 - De Marinis, P., Kaymak, U., Brussee, R., Vessio, G., Castellano, G. **“Matching-Based Few-Shot Semantic Segmentation Models Are Interpretable by Design.”** *Advances in Neural Information Processing Systems (NeurIPS 2026)*, 2026 (to appear). [arXiv](https://arxiv.org/abs/2511.18163)
 - Manco, F., Rinaldi, I., Anglani, R., Lella, E., Castellano, G., Vessio, G. **“Unsupervised emotion pattern discovery in long-form speech via acoustic clustering and language model interpretation.”** *Multimedia Tools and Applications*, 85, 869. [DOI / paper](https://doi.org/10.1007/s11042-026-21994-0)
 - Scaringi, R., Sierra-Múnera, A., Vessio, G., Castellano, G., Krestel, R. **“KARAMEL: Knowledge-Aware Ranking for Multimodal Entity Linking in the Arts via Heterogeneous Graphs.”** *Machine Learning*, 115, 243. [DOI / paper](https://doi.org/10.1007/s10994-026-07172-1)
