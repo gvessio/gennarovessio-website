@@ -584,7 +584,7 @@ h1, h2, h3 {
 /* Keep embedded YouTube videos compact and responsive. */
 div:has(> iframe[src*="youtube.com/embed/"]) {
   width: 100%;
-  max-width: 560px;
+  max-width: 420px !important;
   aspect-ratio: 16 / 9;
   height: auto !important;
   padding-bottom: 0 !important;
