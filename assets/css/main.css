@@ -581,3 +581,12 @@ h1, h2, h3 {
 .prose figure.sfla-photo {
   max-width: 300px;
 }
+/* Keep embedded YouTube videos compact and responsive. */
+div:has(> iframe[src*="youtube.com/embed/"]) {
+  width: 100%;
+  max-width: 560px;
+  aspect-ratio: 16 / 9;
+  height: auto !important;
+  padding-bottom: 0 !important;
+  margin: 1.25rem auto;
+}
