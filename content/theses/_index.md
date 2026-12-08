@@ -24,6 +24,7 @@ A few practical resources for students:
 - an English **[thesis template](https://www.overleaf.com/read/twrsdvtjhmwn#4a2032)**, designed mainly for M.Sc. and Ph.D. theses;
 - a simple **[presentation template](https://docs.google.com/presentation/d/1PTCVvX5vGWbaj1g-Z82IM_ofbD-ecrxb8EYmQdKQirg/edit?usp=sharing)** with guidelines and tips.
 
+<!--
 ## Doctoral supervision
 
 At CILAB, I supervise or co-supervise doctoral research across several of our research directions.
@@ -32,6 +33,7 @@ At CILAB, I supervise or co-supervise doctoral research across several of our re
 - **Co-supervisor:** Mattia Colucci (AI robustness), Lorenzo Abatescianni (knowledge-centric learning), Emanuele Colonna (digital humans), Nicola Fanelli (art understanding), Pasquale De Marinis (drone vision), Raffaele Scaringi (AI for art), Rosa Porro (crowdfunding analytics).
 
 These include both ongoing and previous doctoral projects.
+-->
 
 ## 🌊 A Ph.D. is like navigating stormy waters
 
