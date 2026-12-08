@@ -7,6 +7,12 @@ I like research projects when they create the conditions to test ideas outside a
 
 ## Projects I lead or have led
 
+### ACCESSO — Cash-Flow Management
+
+**2026–2027 · Scientific lead of the University research contract · €111.6k**
+
+Research and development of the Cash-Flow Management component within the ACCESSO project in collaboration with Carelli Servizi Globali Reali, funded under the PIA / PR Puglia FESR-FSE+ 2021–2027 framework.
+
 ### VISTA — Visual Assistance from Drones for Roadside Rescue
 
 **2024–2026 · Principal Investigator · Italian Ministry of Infrastructure and Transport · €200k**
@@ -14,12 +20,6 @@ I like research projects when they create the conditions to test ideas outside a
 VISTA investigates the use of drones, computer vision and AI to improve situational awareness and support post-crash emergency response. The project combines real-world experimentation with local authorities and emergency stakeholders with research on visual assistance from autonomous aerial platforms. The project concluded in 2026, with a final event at the Ministry in Rome on 17 June. [Related publication](https://doi.org/10.1007/978-3-032-39518-4_31).
 
 {{< youtube otm8X46xtcM >}}
-
-### ACCESSO — Cash-Flow Management
-
-**2026–2027 · Scientific lead of the University research contract · €111.6k**
-
-Research and development of the Cash-Flow Management component within the ACCESSO project in collaboration with Carelli Servizi Globali Reali, funded under the PIA / PR Puglia FESR-FSE+ 2021–2027 framework.
 
 ### ISCRA C / CINECA
 
@@ -53,20 +53,8 @@ Research on AI-based assistance for active and healthy ageing in indoor and outd
 
 Research on robust hand-movement biometrics through computational and robotic methods, coordinated by the Universidad de Las Palmas de Gran Canaria.
 
-### EDIH4DT
-
-**2024–2026 · Italian Ministry of Enterprises and Made in Italy · PNRR**
-
-Digital transformation activities for public administrations and companies within the European Digital Innovation Hubs initiative.
-
-### SAFETY
-
-**2024–2026 · Italian Ministry of Enterprises and Made in Italy · PNRR**
-
-AI and data-driven methods for personalised healthy-food pathways against obesity, funded through the Accordi per l'Innovazione programme.
-
 ## Earlier projects
 
-Previous activities include **NEED — Next-Gen Digital Diagnostics**, a PNC-funded project on explainable and trustworthy AI for digital diagnostics; **MIAFF — Modello Integrato di Analisi dei Fabbisogni Formativi**, on training-needs analysis for small local authorities (Department of Public Administration); and the PNRR-funded projects **FAIR — Future Artificial Intelligence Research**, where I contributed to Spoke 6 on Symbiotic AI; and **GRINS — Growing Resilient, INclusive and Sustainable**, where I contributed to research on territorial sustainability.
+Previous activities include **EDIH4DT** (2024–2026), on digital transformation for public administrations and companies; **SAFETY** (2024–2026), on AI and data-driven personalised healthy-food pathways against obesity; **NEED — Next-Gen Digital Diagnostics**, a PNC-funded project on explainable and trustworthy AI for digital diagnostics; **MIAFF — Modello Integrato di Analisi dei Fabbisogni Formativi**, on training-needs analysis for small local authorities (Department of Public Administration); and the PNRR-funded projects **FAIR — Future Artificial Intelligence Research**, where I contributed to Spoke 6 on Symbiotic AI; and **GRINS — Growing Resilient, INclusive and Sustainable**, where I contributed to research on territorial sustainability.
 
 Earlier work also includes the **HAND** PRIN project on handwriting analysis against neuromuscular diseases and a multidisciplinary **Horizon Europe Seeds** project on the digitisation and valorisation of written cultural heritage.
