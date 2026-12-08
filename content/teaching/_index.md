@@ -25,7 +25,9 @@ This course bridges programming theory and practical software development. It em
 
 Over the years I have also taught or co-taught **Big Data Management and Analysis**, **Computational Intelligence** at M.Sc. level, **Formal Methods for Security**, courses in **Computer Science / Information Processing Systems** at the School of Medicine, and **Java Programming Basics** at ITS Apulia Digital Maker.
 
-I also taught a doctoral course in **Deep Learning** for the Ph.D. programme in Computer Science and Mathematics, and gave the doctoral seminar *“Learn the art (of getting published) and put it aside”* within the *Scientific Research Writing* series.
+I have also taught **Foundations of Deep Learning** within the IADS Master's programme, jointly offered by the University of Bari and the Polytechnic University of Bari.
+
+At doctoral level, I taught a course in **Deep Learning** for the Ph.D. programme in Computer Science and Mathematics, and gave the doctoral seminar *“Learn the art (of getting published) and put it aside”* within the *Scientific Research Writing* series.
 
 ## Institutional service
 
